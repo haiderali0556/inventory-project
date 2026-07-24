@@ -1,10 +1,12 @@
 class Item:
+
     def __init__(self, name, quantity, price, sku):
+        # Validation
         if quantity < 0:
-            raise ValueError("Quantity cannot be negative")
+            raise ValueError("Quantity cannot be negative.")
 
         if price < 0:
-            raise ValueError("Price cannot be negative")
+            raise ValueError("Price cannot be negative.")
 
         self.name = name
         self.quantity = quantity
